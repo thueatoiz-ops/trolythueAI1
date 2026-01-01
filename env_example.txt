@@ -1,0 +1,4 @@
+OPENAI_API_KEY=your_openai_api_key_here
+
+Lưu ý: Đổi tên file này thành .env và thay thế your_openai_api_key_here bằng API key thực của bạn.
+
